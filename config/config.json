@@ -1,0 +1,33 @@
+{
+  "server": {
+    "name": "Hammer CAD MCP",
+    "version": "0.1.0"
+  },
+  "backends": {
+    "dxf": {
+      "enabled": true,
+      "dxf_version": "R2018"
+    },
+    "openscad": {
+      "enabled": true,
+      "binary_path": "openscad",
+      "render_timeout_seconds": 30
+    },
+    "ifc": {
+      "enabled": false
+    }
+  },
+  "output": {
+    "directory": "./output"
+  },
+  "nlp": {
+    "engine": "ollama",
+    "fallback_llm": true,
+    "ollama_url": "http://127.0.0.1:11434",
+    "ollama_model": "llama3:latest",
+    "timeout_seconds": 120
+  },
+  "scripting": {
+    "allow_filesystem_in_exec": false
+  }
+}

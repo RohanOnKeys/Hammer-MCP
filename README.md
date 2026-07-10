@@ -1,8 +1,7 @@
 # Hammer MCP
 
 Hammer MCP is a standalone Model Context Protocol server for generating CAD
-files. It exposes DXF and OpenSCAD operations to MCP clients and contains no
-interactive user CLI.
+files. It exposes DXF and OpenSCAD operations to MCP clients. Check CLI version for CLI interactions
 
 ## Capabilities
 
@@ -56,4 +55,5 @@ python scripts\mcp_smoke_test.py
 ```
 
 Generated files are written to `output/`.
+
 
